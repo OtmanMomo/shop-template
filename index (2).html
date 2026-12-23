@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مقهى النخيل — أنزا، أكادير</title>
+<meta name="description" content="مقهى ومخبزة في أنزا، أكادير: قهوة محمّصة يومياً، فطور مغربي، وحلويات مخبوزة في المكان. اطلب على واتساب.">
+<meta name="theme-color" content="#0F6B4F">
+<meta property="og:type" content="website">
+<meta property="og:title" content="مقهى النخيل — أنزا، أكادير">
+<meta property="og:description" content="قهوة محمّصة يومياً، فطور مغربي، وحلويات مخبوزة في المكان.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F6B4F'/%3E%3Ctext x='32' y='43' font-family='Tahoma,Arial' font-size='30' font-weight='bold' fill='%23fff' text-anchor='middle'%3E%D9%86%3C/text%3E%3C/svg%3E">
+<style>
+  *{box-sizing:border-box}
+  :root{
+    --accent:#0F6B4F;
+    --accent-dark:#0A4A37;
+    --bg:#FAF7F2;
+    --surface:#FFFFFF;
+    --ink:#161A18;
+    --muted:#5E6864;
+    --line:#E7E1D7;
+    --radius:16px;
+    --maxw:660px;
+    --font:system-ui,-apple-system,"Segoe UI","Noto Kufi Arabic","Noto Naskh Arabic","Geeza Pro",Tahoma,Arial,sans-serif;
+  }
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:var(--font);font-size:16px;line-height:1.75;
+    padding-bottom:92px;
+  }
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  .wrap{width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:20px}
+
+  /* ---------- شريط النموذج التجريبي ---------- */
+  .demo{background:#F4E8CE;color:#5A4416;font-size:12.5px;text-align:center;padding:7px 16px}
+
+  /* ---------- الشريط العلوي ---------- */
+  .top{position:sticky;top:0;z-index:20;background:rgba(250,247,242,.95);border-bottom:1px solid var(--line)}
+  .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:58px}
+  .top .name{font-weight:700;font-size:16.5px}
+  .top .call{display:inline-flex;align-items:center;gap:7px;font-size:13.5px;font-weight:600;text-decoration:none;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:8px 14px}
+  .top .call svg{width:15px;height:15px;fill:var(--accent)}
+
+  /* ---------- الواجهة ---------- */
+  .hero{padding:30px 0 32px}
+  .kicker{display:flex;align-items:center;gap:8px;margin:0 0 14px;font-size:12.5px;color:var(--muted)}
+  .kicker::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent);flex:none}
+  h1{margin:0 0 12px;font-size:clamp(28px,8.5vw,40px);line-height:1.25;font-weight:700;letter-spacing:-.3px}
+  .lead{margin:0 0 22px;color:var(--muted);font-size:16.5px;max-width:36ch}
+  .actions{display:flex;flex-wrap:wrap;gap:10px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 20px;border-radius:12px;text-decoration:none;font-weight:600;font-size:15px;border:1px solid transparent}
+  .btn svg{width:18px;height:18px;flex:none}
+  .btn.primary{background:var(--accent);color:#fff}
+  .btn.primary:active{background:var(--accent-dark)}
+  .btn.ghost{background:var(--surface);color:var(--ink);border-color:var(--line)}
+  .hero-img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius);margin-top:24px;box-shadow:0 14px 34px -22px rgba(0,0,0,.45)}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+  .chip{font-size:12.5px;color:var(--muted);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+
+  /* ---------- الأقسام ---------- */
+  section{padding:34px 0;border-top:1px solid var(--line)}
+  h2{margin:0 0 6px;font-size:20px;font-weight:700}
+  .sub{margin:0 0 20px;color:var(--muted);font-size:14.5px}
+  .about p{margin:0 0 14px;font-size:16px;color:#2A322F}
+  .about p:last-child{margin-bottom:0}
+
+  /* ---------- المنيو ---------- */
+  .group{margin-bottom:24px}
+  .group:last-child{margin-bottom:0}
+  .group h3{margin:0 0 6px;font-size:13.5px;font-weight:700;color:var(--accent)}
+  .item{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
+  .item:last-child{border-bottom:0;padding-bottom:2px}
+  .item .n{font-weight:600;font-size:15.5px}
+  .item .d{display:block;margin-top:2px;font-weight:400;font-size:13.5px;color:var(--muted)}
+  .num{direction:ltr;unicode-bidi:isolate}
+  .price{font-weight:700;font-size:15px;white-space:nowrap;font-variant-numeric:tabular-nums}
+  .price small{font-weight:500;font-size:11.5px;color:var(--muted);margin-inline-start:3px}
+
+  /* ---------- الصور ---------- */
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .shot{aspect-ratio:4/3;overflow:hidden;border-radius:12px;background:#EDE7DC}
+  .shot img{width:100%;height:100%;object-fit:cover}
+
+  /* ---------- التوقيت ---------- */
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:6px 16px}
+  .hrow{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+  .hrow:last-child{border-bottom:0}
+  .hrow .t{font-variant-numeric:tabular-nums;color:var(--muted)}
+  .hrow.today{font-weight:700}
+  .hrow.today .t{color:var(--accent)}
+
+  /* ---------- التواصل ---------- */
+  .contact-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+  .cline{display:flex;align-items:flex-start;gap:11px;margin-bottom:16px;font-size:15px}
+  .cline svg{width:18px;height:18px;flex:none;margin-top:3px;fill:var(--accent)}
+  .cline a{text-decoration:none;border-bottom:1px solid var(--line)}
+  .contact-card .actions{margin-top:4px;flex-direction:column}
+  .contact-card .btn{width:100%}
+
+  /* ---------- التذييل ---------- */
+  footer{background:#141A17;color:#CBD4CF;padding:30px 0 28px;font-size:13.5px;line-height:1.8}
+  footer .fname{color:#fff;font-weight:700;font-size:16px;margin-bottom:4px}
+  footer p{margin:0 0 6px}
+  footer .fine{color:#8B968F;font-size:12px;margin-top:14px}
+
+  /* ---------- شريط الطلب السفلي (الهاتف) ---------- */
+  .cta{position:fixed;inset-inline:0;bottom:0;z-index:30;background:rgba(250,247,242,.97);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
+  .cta .wrap{padding:0;display:flex;gap:10px}
+  .cta .btn{flex:1;font-size:14px;padding:12px 8px;white-space:nowrap}
+
+  @media (max-width:480px){
+    .hero .actions{flex-direction:column}
+    .hero .actions .btn{width:100%}
+  }
+  @media (min-width:760px){
+    body{padding-bottom:0}
+    .cta{display:none}
+    .grid{grid-template-columns:repeat(4,1fr)}
+    .contact-card .btn{flex:0 0 auto}
+  }
+  @media (min-width:900px){
+    :root{--maxw:980px}
+    .hero{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center;padding:48px 0}
+    .hero-img{margin-top:0;aspect-ratio:1/1}
+    .menu-cols{columns:2;column-gap:40px}
+    .group{break-inside:avoid}
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<div class="demo" id="demoBar"></div>
+
+<header class="top">
+  <div class="wrap">
+    <span class="name" id="topName"></span>
+    <a class="call" id="topCall" href="#">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.5.6.6 0 1.1.5 1.1 1.1V20c0 .6-.5 1.1-1.1 1.1C10.4 21.1 2.9 13.6 2.9 4.1 2.9 3.5 3.4 3 4 3h3.3c.6 0 1.1.5 1.1 1.1 0 1.2.2 2.4.6 3.5.1.4 0 .8-.2 1l-2.2 2.2z"/></svg>
+      <span id="topCallText" class="num"></span>
+    </a>
+  </div>
+</header>
+
+<main>
+  <section class="hero" style="border-top:0">
+    <div class="wrap">
+      <div>
+        <p class="kicker" id="kicker"></p>
+        <h1 id="hName"></h1>
+        <p class="lead" id="tagline"></p>
+        <div class="actions" id="heroActions"></div>
+      </div>
+      <img class="hero-img" id="heroImg" alt="" fetchpriority="high" decoding="async">
+      <div class="chips" id="chips" style="grid-column:1/-1"></div>
+    </div>
+  </section>
+
+  <section class="about">
+    <div class="wrap">
+      <h2>على المحل</h2>
+      <div id="aboutBody"></div>
+    </div>
+  </section>
+
+  <section id="menu">
+    <div class="wrap">
+      <h2>المنيو والأسعار</h2>
+      <p class="sub" id="menuSub"></p>
+      <div class="menu-cols" id="menuBody"></div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="wrap">
+      <h2>من المحل</h2>
+      <p class="sub">صور من الفضاء ومن الحلويات.</p>
+      <div class="grid" id="galleryGrid"></div>
+    </div>
+  </section>
+
+  <section id="hours">
+    <div class="wrap">
+      <h2>أوقات العمل</h2>
+      <p class="sub" id="hoursSub"></p>
+      <div class="card" id="hoursCard"></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2>الموقع والتواصل</h2>
+      <p class="sub">قريب منك في أنزا، والطلب كيوصل داخل المدينة.</p>
+      <div class="contact-card" id="contactCard"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="fname" id="footName"></p>
+    <p id="footLine"></p>
+    <p class="fine">صور توضيحية (CC0). الأسعار والأرقام في هذا النموذج وهمية.</p>
+  </div>
+</footer>
+
+<div class="cta">
+  <div class="wrap" id="ctaBar"></div>
+</div>
+
+<script>
+/* ============================================================================
+   عدّل من هنا فقط
+   ----------------------------------------------------------------------------
+   كل ما في الموقع (الاسم، الألوان، الهاتف، التوقيت، المنيو، الصور) كيتقرا من
+   هاد الكائن. بدّل القيم وخلاص — ما كاين ما تمس شي حاجة أخرى.
+   الصور: بدّل الملفات photo-1.jpg ... photo-4.jpg بصور المحل بنفس الأسماء.
+   ========================================================================== */
+const SITE = {
+  brand: {
+    name: "مقهى النخيل",
+    category: "مقهى ومخبزة",
+    area: "أنزا · أكادير",
+    tagline: "قهوة محمّصة يومياً، فطور مغربي، وحلويات تخرج من الفرن في نفس الصباح.",
+    // الألوان: بدّل غير هاد الجوج
+    accent: "#0F6B4F",
+    accentDark: "#0A4A37"
+  },
+
+  demo: {
+    show: true,                                  // خليها false ملي تسلّم الموقع لصاحب المحل
+    text: "نموذج تجريبي: الاسم والأسعار والأرقام وهمية"
+  },
+
+  contact: {
+    phoneDisplay: "06 00 00 00 00",
+    phone: "+212600000000",                      // كيتستعمل في زر الاتصال
+    whatsapp: "+212600000000",                   // 212 + الرقم بلا 0
+    whatsappText: "السلام عليكم، بغيت نسول على المنيو / نحجز طاولة.",
+    address: "شارع الحسن الثاني، قرب سوق أنزا، أكادير",
+    mapQuery: "Anza, Agadir, Morocco"            // كيتصاوب منو رابط خرائط جوجل
+  },
+
+  hours: [
+    { label: "الاثنين – الجمعة", time: "07:00 – 23:00", days: [1,2,3,4,5] },
+    { label: "السبت",            time: "08:00 – 23:30", days: [6] },
+    { label: "الأحد",            time: "08:00 – 22:00", days: [0] }
+  ],
+
+  highlights: ["تحميص يومي", "فطور حتى 12:00", "توصيل داخل أنزا"],
+
+  about: [
+    "محل صغير في قلب أنزا، كنخدمو فيه القهوة والفطور المغربي والحلويات اللي كتخرج من الفرن ديالنا في نفس الصباح.",
+    "الجلسة هادية، الواي فاي مجاني، والخدمة سريعة. وكل شي كيتحضر يوم بيوم، بلا مواد محفوظة."
+  ],
+
+  menuSub: "الأسعار بالدرهم المغربي، والمنيو كيتبدل مع الموسم.",
+
+  menu: [
+    { group: "قهوة ومشروبات", items: [
+      { name: "إسبريسو", desc: "كوب صغير، تحميص داكن", price: "10" },
+      { name: "نص نص", desc: "قهوة بالحليب", price: "12" },
+      { name: "قهوة نوار", desc: "قهوة سوداء كبيرة", price: "14" },
+      { name: "أتاي بالنعناع", desc: "براد صغير", price: "15" },
+      { name: "عصير برتقال طازج", desc: "معصور في المكان", price: "18" }
+    ]},
+    { group: "فطور", items: [
+      { name: "مسمن بالعسل", desc: "مع جبن وأملو", price: "20" },
+      { name: "بغرير", desc: "مع العسل والزبدة", price: "18" },
+      { name: "بيض بالخليع", desc: "مع خبز بلدي", price: "25" },
+      { name: "حريرة", desc: "طبق ساخن", price: "12" }
+    ]},
+    { group: "حلويات", items: [
+      { name: "كرواصون بالزبدة", desc: "مخبوز في الصباح", price: "8" },
+      { name: "حلوى اللوز", desc: "القطعة", price: "10" },
+      { name: "كيك الشوكولاتة", desc: "القطعة", price: "15" },
+      { name: "تشيز كيك", desc: "القطعة", price: "18" }
+    ]}
+  ],
+
+  gallery: [
+    { src: "photo-1.jpg", alt: "كرواصون بالزبدة على طاولة خشبية" },
+    { src: "photo-2.jpg", alt: "واجهة الحلويات داخل المحل" },
+    { src: "photo-3.jpg", alt: "قطعة كيك مع كوب قهوة" },
+    { src: "photo-4.jpg", alt: "كيك الجزر مع لاتيه" }
+  ]
+};
+
+/* ==========================================================================
+   من هنا لتحت: الكود. ما تحتاجش تبدلو.
+   ========================================================================== */
+(function () {
+  const d = document;
+  const el = (id) => d.getElementById(id);
+  const root = d.documentElement.style;
+
+  // الألوان
+  root.setProperty('--accent', SITE.brand.accent);
+  root.setProperty('--accent-dark', SITE.brand.accentDark);
+
+  // روابط
+  const waDigits = SITE.contact.whatsapp.replace(/[^\d]/g, '');
+  const waHref = 'https://wa.me/' + waDigits + '?text=' + encodeURIComponent(SITE.contact.whatsappText);
+  const telHref = 'tel:' + SITE.contact.phone.replace(/\s/g, '');
+  const mapHref = 'https://maps.google.com/?q=' + encodeURIComponent(SITE.contact.mapQuery);
+
+  const ICON_WA = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a9.9 9.9 0 0 0-8.5 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.6-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.1-.2 0-.4.1-.5l.7-.8c.1-.2.1-.3 0-.5l-.7-1.6c-.1-.3-.3-.3-.5-.3h-.5c-.2 0-.5.1-.7.4-.3.3-.9.9-.9 2.1 0 1.3.9 2.5 1 2.7.1.2 1.7 2.7 4.2 3.7 2 .8 2.5.7 2.9.6.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1-.1-.1-.2-.2-.3-.2z"/></svg>';
+  const ICON_PHONE = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.5.6.6 0 1.1.5 1.1 1.1V20c0 .6-.5 1.1-1.1 1.1C10.4 21.1 2.9 13.6 2.9 4.1 2.9 3.5 3.4 3 4 3h3.3c.6 0 1.1.5 1.1 1.1 0 1.2.2 2.4.6 3.5.1.4 0 .8-.2 1l-2.2 2.2z"/></svg>';
+  const ICON_PIN = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>';
+
+  const waBtn = (cls) => '<a class="btn ' + cls + '" href="' + waHref + '" target="_blank" rel="noopener">' + ICON_WA + 'اطلب على واتساب</a>';
+  const callBtn = (cls) => '<a class="btn ' + cls + '" href="' + telHref + '">' + ICON_PHONE + 'اتصل بنا</a>';
+
+  // شريط النموذج
+  if (SITE.demo.show) {
+    el('demoBar').textContent = SITE.demo.text;
+  } else {
+    el('demoBar').remove();
+  }
+
+  // الشريط العلوي
+  el('topName').textContent = SITE.brand.name;
+  el('topCall').href = telHref;
+  el('topCallText').textContent = SITE.contact.phoneDisplay;
+
+  // الواجهة
+  el('kicker').textContent = SITE.brand.category + ' · ' + SITE.brand.area;
+  el('hName').textContent = SITE.brand.name;
+  el('tagline').textContent = SITE.brand.tagline;
+  el('heroActions').innerHTML = waBtn('primary') + '<a class="btn ghost" href="#menu">شوف المنيو</a>';
+  const heroImg = el('heroImg');
+  heroImg.src = SITE.gallery[0].src;
+  heroImg.alt = SITE.gallery[0].alt;
+  el('chips').innerHTML = SITE.highlights.map((h) => '<span class="chip">' + h + '</span>').join('');
+
+  // على المحل
+  el('aboutBody').innerHTML = SITE.about.map((p) => '<p>' + p + '</p>').join('');
+
+  // المنيو
+  el('menuSub').textContent = SITE.menuSub;
+  el('menuBody').innerHTML = SITE.menu.map((g) =>
+    '<div class="group"><h3>' + g.group + '</h3>' +
+    g.items.map((it) =>
+      '<div class="item"><div><span class="n">' + it.name + '</span>' +
+      (it.desc ? '<span class="d">' + it.desc + '</span>' : '') +
+      '</div><div class="price">' + it.price + '<small>د.م</small></div></div>'
+    ).join('') + '</div>'
+  ).join('');
+
+  // الصور
+  el('galleryGrid').innerHTML = SITE.gallery.map((g) =>
+    '<div class="shot"><img src="' + g.src + '" alt="' + g.alt + '" loading="lazy" decoding="async" width="760" height="570"></div>'
+  ).join('');
+
+  // التوقيت
+  const today = new Date().getDay();
+  el('hoursSub').textContent = 'مفتوح كل أيام الأسبوع.';
+  el('hoursCard').innerHTML = SITE.hours.map((h) => {
+    const isToday = (h.days || []).indexOf(today) !== -1;
+    return '<div class="hrow' + (isToday ? ' today' : '') + '"><span>' + h.label +
+      (isToday ? ' <span style="color:var(--accent);font-size:12px">(اليوم)</span>' : '') +
+      '</span><span class="t num">' + h.time + '</span></div>';
+  }).join('');
+
+  // التواصل
+  el('contactCard').innerHTML =
+    '<div class="cline">' + ICON_PIN + '<span>' + SITE.contact.address + '</span></div>' +
+    '<div class="cline">' + ICON_PHONE + '<a class="num" href="' + telHref + '">' + SITE.contact.phoneDisplay + '</a></div>' +
+    '<div class="actions">' + waBtn('primary') + '<a class="btn ghost" href="' + mapHref + '" target="_blank" rel="noopener">' + ICON_PIN + 'افتح الخريطة</a></div>';
+
+  // التذييل
+  el('footName').textContent = SITE.brand.name;
+  el('footLine').innerHTML = SITE.contact.address + '<br><span class="num">' + SITE.contact.phoneDisplay + '</span>';
+
+  // شريط الطلب السفلي
+  el('ctaBar').innerHTML = waBtn('primary') + callBtn('ghost');
+
+  // بيانات جوجل (LocalBusiness)
+  const ld = {
+    '@context': 'https://schema.org',
+    '@type': 'LocalBusiness',
+    name: SITE.brand.name,
+    description: SITE.brand.tagline,
+    telephone: SITE.contact.phone,
+    address: { '@type': 'PostalAddress', streetAddress: SITE.contact.address, addressCountry: 'MA' },
+    openingHours: SITE.hours.map((h) => h.label + ' ' + h.time)
+  };
+  const s = d.createElement('script');
+  s.type = 'application/ld+json';
+  s.textContent = JSON.stringify(ld);
+  d.head.appendChild(s);
+})();
+</script>
+</body>
+</html>
