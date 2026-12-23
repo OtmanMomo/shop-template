@@ -5,21 +5,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>مقهى النخيل — أنزا، أكادير</title>
 <meta name="description" content="مقهى ومخبزة في أنزا، أكادير: قهوة محمّصة يومياً، فطور مغربي، وحلويات مخبوزة في المكان. اطلب على واتساب.">
-<meta name="theme-color" content="#0F6B4F">
+<meta name="theme-color" content="#4C1D95">
 <meta property="og:type" content="website">
 <meta property="og:title" content="مقهى النخيل — أنزا، أكادير">
 <meta property="og:description" content="قهوة محمّصة يومياً، فطور مغربي، وحلويات مخبوزة في المكان.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F6B4F'/%3E%3Ctext x='32' y='43' font-family='Tahoma,Arial' font-size='30' font-weight='bold' fill='%23fff' text-anchor='middle'%3E%D9%86%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237C3AED'/%3E%3Cstop offset='.6' stop-color='%23DB2777'/%3E%3Cstop offset='1' stop-color='%23F59E0B'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ctext x='32' y='43' font-family='Tahoma,Arial' font-size='30' font-weight='bold' fill='%23fff' text-anchor='middle'%3E%D9%86%3C/text%3E%3C/svg%3E">
 <style>
   *{box-sizing:border-box}
   :root{
-    --accent:#0F6B4F;
-    --accent-dark:#0A4A37;
-    --bg:#FAF7F2;
+    --accent:#7C3AED;
+    --accent-2:#DB2777;
+    --accent-3:#F59E0B;
+    --accent-dark:#5B21B6;
+    --grad:linear-gradient(115deg,#7C3AED 0%,#DB2777 52%,#F59E0B 100%);
+    --bg:#FBFAFF;
     --surface:#FFFFFF;
-    --ink:#161A18;
-    --muted:#5E6864;
-    --line:#E7E1D7;
+    --ink:#171320;
+    --muted:#5D5668;
+    --line:#E9E4F2;
     --radius:16px;
     --maxw:660px;
     --font:system-ui,-apple-system,"Segoe UI","Noto Kufi Arabic","Noto Naskh Arabic","Geeza Pro",Tahoma,Arial,sans-serif;
@@ -35,53 +38,85 @@
   .wrap{width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:20px}
 
   /* ---------- شريط النموذج التجريبي ---------- */
-  .demo{background:#F4E8CE;color:#5A4416;font-size:12.5px;text-align:center;padding:7px 16px}
+  .demo{background:linear-gradient(90deg,#F5E9FF,#FFF1DC);color:#4C1D95;font-size:12.5px;text-align:center;padding:7px 16px;font-weight:600}
 
   /* ---------- الشريط العلوي ---------- */
   .top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+  .top::before{content:"";position:absolute;inset-inline:0;top:0;height:3px;background:var(--grad)}
   .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:58px}
   .top .name{font-weight:700;font-size:16.5px}
-  .top .call{display:inline-flex;align-items:center;gap:7px;font-size:13.5px;font-weight:600;text-decoration:none;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:8px 14px}
-  .top .call svg{width:15px;height:15px;fill:var(--accent)}
+  .top .call{display:inline-flex;align-items:center;gap:7px;font-size:13.5px;font-weight:700;text-decoration:none;color:#fff;background:var(--grad);border-radius:999px;padding:8px 14px;box-shadow:0 6px 16px -8px rgba(124,58,237,.8)}
+  .top .call svg{width:15px;height:15px;fill:#fff}
 
   /* ---------- الواجهة ---------- */
-  .hero{padding:30px 0 32px}
-  .kicker{display:flex;align-items:center;gap:8px;margin:0 0 14px;font-size:12.5px;color:var(--muted)}
-  .kicker::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent);flex:none}
-  h1{margin:0 0 12px;font-size:clamp(28px,8.5vw,40px);line-height:1.25;font-weight:700;letter-spacing:-.3px}
-  .lead{margin:0 0 22px;color:var(--muted);font-size:16.5px;max-width:36ch}
+  .hero{
+    position:relative;overflow:hidden;isolation:isolate;color:#fff;
+    padding:26px 0 30px;border-radius:0 0 30px 30px;
+    background:
+      radial-gradient(90% 70% at 8% -10%, rgba(253,224,71,.55) 0%, transparent 58%),
+      radial-gradient(85% 65% at 100% 108%, rgba(34,211,238,.45) 0%, transparent 60%),
+      linear-gradient(135deg,#4C1D95 0%,#831843 55%,#7C2D12 100%);
+  }
+  .hero-bg{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+  .blob{position:absolute;border-radius:50%;filter:blur(30px);opacity:.6;mix-blend-mode:screen;will-change:transform}
+  .b1{width:210px;height:210px;background:#F472B6;top:-70px;left:-60px;animation:drift1 19s ease-in-out infinite}
+  .b2{width:250px;height:250px;background:#22D3EE;bottom:-110px;right:-80px;animation:drift2 24s ease-in-out infinite}
+  .b3{width:150px;height:150px;background:#FBBF24;top:46%;left:38%;opacity:.45;animation:drift3 27s ease-in-out infinite}
+  @keyframes drift1{50%{transform:translate(34px,42px) scale(1.18)}}
+  @keyframes drift2{50%{transform:translate(-40px,-28px) scale(1.12)}}
+  @keyframes drift3{50%{transform:translate(18px,-46px) scale(1.25)}}
+  .ring{position:absolute;border-radius:50%;border:1.5px solid rgba(255,255,255,.3)}
+  .r1{width:300px;height:300px;top:-120px;right:-90px;animation:spin 44s linear infinite}
+  .r2{width:190px;height:190px;bottom:-50px;left:6%;border-style:dashed;border-color:rgba(255,255,255,.28);opacity:.7;animation:spin 62s linear infinite reverse}
+  .r3{width:90px;height:90px;top:56%;right:8%;border-color:rgba(255,255,255,.4);animation:spin 30s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .dots{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.4) 1px,transparent 1px);background-size:20px 20px;opacity:.22;-webkit-mask-image:linear-gradient(to bottom,#000,transparent 72%);mask-image:linear-gradient(to bottom,#000,transparent 72%)}
+  .sweep{position:absolute;top:-50%;left:-70%;width:55%;height:200%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.26),transparent);transform:rotate(16deg);animation:sweep 8s ease-in-out infinite}
+  @keyframes sweep{0%{transform:translateX(-30%) rotate(16deg)}65%,100%{transform:translateX(340%) rotate(16deg)}}
+
+  .hero-in{position:relative;z-index:1;display:grid;gap:18px}
+  .kicker{display:flex;align-items:center;gap:9px;margin:0 0 14px;font-size:12.5px;font-weight:600;color:rgba(255,255,255,.92)}
+  .kicker::before{content:"";width:7px;height:7px;border-radius:50%;background:#FDE047;box-shadow:0 0 0 4px rgba(253,224,71,.25);flex:none}
+  h1{margin:0 0 10px;font-size:clamp(28px,8.4vw,42px);line-height:1.18;font-weight:800;letter-spacing:-.4px;text-shadow:0 2px 22px rgba(0,0,0,.35)}
+  .lead{margin:0 0 18px;color:rgba(255,255,255,.92);font-size:15.5px;max-width:32ch}
   .actions{display:flex;flex-wrap:wrap;gap:10px}
-  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 20px;border-radius:12px;text-decoration:none;font-weight:600;font-size:15px;border:1px solid transparent}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 20px;border-radius:12px;text-decoration:none;font-weight:700;font-size:15px;border:1px solid transparent}
   .btn svg{width:18px;height:18px;flex:none}
-  .btn.primary{background:var(--accent);color:#fff}
-  .btn.primary:active{background:var(--accent-dark)}
+  .btn.primary{background:var(--grad);color:#fff;box-shadow:0 12px 26px -14px rgba(219,39,119,.9)}
+  .btn.primary:active{filter:brightness(.92)}
   .btn.ghost{background:var(--surface);color:var(--ink);border-color:var(--line)}
-  .hero-img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius);margin-top:24px;box-shadow:0 14px 34px -22px rgba(0,0,0,.45)}
-  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-  .chip{font-size:12.5px;color:var(--muted);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+  .hero .btn.primary{background:#fff;color:#3B0B5B;box-shadow:0 14px 30px -14px rgba(0,0,0,.55)}
+  .hero .btn.ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.5);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+  .hero-photo{position:relative;margin-top:2px;border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.35);box-shadow:0 26px 55px -26px rgba(0,0,0,.7);animation:float 10s ease-in-out infinite}
+  .hero-photo img{width:100%;aspect-ratio:16/10;object-fit:cover}
+  @keyframes float{50%{transform:translateY(-7px)}}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{font-size:12px;font-weight:600;color:#fff;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.34);border-radius:999px;padding:5px 11px;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
 
   /* ---------- الأقسام ---------- */
   section{padding:34px 0;border-top:1px solid var(--line);scroll-margin-top:70px}
-  h2{margin:0 0 6px;font-size:20px;font-weight:700}
+  .hero{border-top:0}
+  h2{margin:0 0 6px;font-size:20px;font-weight:800}
+  h2::after{content:"";display:block;width:44px;height:4px;border-radius:2px;background:var(--grad);margin-top:8px}
   .sub{margin:0 0 20px;color:var(--muted);font-size:14.5px}
-  .about p{margin:0 0 14px;font-size:16px;color:#2A322F}
+  .about p{margin:0 0 14px;font-size:16px;color:#2C2833}
   .about p:last-child{margin-bottom:0}
 
   /* ---------- المنيو ---------- */
   .group{margin-bottom:24px}
   .group:last-child{margin-bottom:0}
-  .group h3{margin:0 0 6px;font-size:13.5px;font-weight:700;color:var(--accent)}
+  .group h3{margin:0 0 6px;font-size:13.5px;font-weight:800;color:var(--accent)}
   .item{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
   .item:last-child{border-bottom:0;padding-bottom:2px}
   .item .n{font-weight:600;font-size:15.5px}
   .item .d{display:block;margin-top:2px;font-weight:400;font-size:13.5px;color:var(--muted)}
-  .num{direction:ltr;unicode-bidi:isolate}
-  .price{font-weight:700;font-size:15px;white-space:nowrap;font-variant-numeric:tabular-nums}
+  .price{font-weight:800;font-size:15px;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--accent-2)}
   .price small{font-weight:500;font-size:11.5px;color:var(--muted);margin-inline-start:3px}
+  .num{direction:ltr;unicode-bidi:isolate}
 
   /* ---------- الصور ---------- */
   .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-  .shot{aspect-ratio:4/3;overflow:hidden;border-radius:12px;background:#EDE7DC}
+  .shot{aspect-ratio:4/3;overflow:hidden;border-radius:12px;background:#EDE7F7}
   .shot img{width:100%;height:100%;object-fit:cover}
 
   /* ---------- التوقيت ---------- */
@@ -90,7 +125,7 @@
   .hrow:last-child{border-bottom:0}
   .hrow .t{font-variant-numeric:tabular-nums;color:var(--muted)}
   .hrow.today{font-weight:700}
-  .hrow.today .t{color:var(--accent)}
+  .hrow.today .t{color:var(--accent);font-weight:700}
 
   /* ---------- التواصل ---------- */
   .contact-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
@@ -101,34 +136,37 @@
   .contact-card .btn{width:100%}
 
   /* ---------- التذييل ---------- */
-  footer{background:#141A17;color:#CBD4CF;padding:30px 0 28px;font-size:13.5px;line-height:1.8}
-  footer .fname{color:#fff;font-weight:700;font-size:16px;margin-bottom:4px}
+  footer{background:#170F26;color:#CFC8DC;padding:30px 0 28px;font-size:13.5px;line-height:1.8;border-top:4px solid transparent;border-image:var(--grad) 1}
+  footer .fname{color:#fff;font-weight:800;font-size:16px;margin-bottom:4px}
   footer p{margin:0 0 6px}
-  footer .fine{color:#8B968F;font-size:12px;margin-top:14px}
+  footer .fine{color:#918AA0;font-size:12px;margin-top:14px}
 
-  /* ---------- شريط الطلب السفلي (الهاتف) ---------- */
-  .cta{position:fixed;inset-inline:0;bottom:0;z-index:30;background:rgba(250,247,242,.97);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
+  /* ---------- شريط الطلب السفلي ---------- */
+  .cta{position:fixed;inset-inline:0;bottom:0;z-index:30;background:rgba(251,250,255,.97);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
   .cta .wrap{padding:0;display:flex;gap:10px}
   .cta .btn{flex:1;font-size:14px;padding:12px 8px;white-space:nowrap}
 
   @media (max-width:480px){
-    .hero .actions{flex-direction:column}
-    .hero .actions .btn{width:100%}
+    .hero .actions{display:grid;grid-template-columns:1.4fr 1fr;gap:8px}
+    .hero .actions .btn{font-size:14px;padding:12px 10px;white-space:nowrap}
   }
   @media (min-width:760px){
     body{padding-bottom:0}
     .cta{display:none}
     .grid{grid-template-columns:repeat(4,1fr)}
-    .contact-card .btn{flex:0 0 auto}
+    .contact-card .btn{width:auto}
   }
   @media (min-width:900px){
     :root{--maxw:980px}
-    .hero{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center;padding:48px 0}
-    .hero-img{margin-top:0;aspect-ratio:1/1}
+    .hero{padding:52px 0 58px}
+    .hero-in{grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+    .hero-photo img{aspect-ratio:1/1}
     .menu-cols{columns:2;column-gap:40px}
     .group{break-inside:avoid}
   }
-  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+  }
 </style>
 </head>
 <body>
@@ -146,23 +184,35 @@
 </header>
 
 <main>
-  <section class="hero" style="border-top:0">
-    <div class="wrap">
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true">
+      <span class="blob b1"></span>
+      <span class="blob b2"></span>
+      <span class="blob b3"></span>
+      <span class="ring r1"></span>
+      <span class="ring r2"></span>
+      <span class="ring r3"></span>
+      <span class="dots"></span>
+      <span class="sweep"></span>
+    </div>
+    <div class="wrap hero-in">
       <div>
         <p class="kicker" id="kicker"></p>
         <h1 id="hName"></h1>
         <p class="lead" id="tagline"></p>
         <div class="actions" id="heroActions"></div>
+        <div class="chips" id="chips" style="margin-top:14px"></div>
       </div>
-      <img class="hero-img" id="heroImg" alt="" fetchpriority="high" decoding="async">
-      <div class="chips" id="chips" style="grid-column:1/-1"></div>
+      <div class="hero-photo">
+        <img id="heroImg" alt="" fetchpriority="high" decoding="async" width="760" height="570">
+      </div>
     </div>
   </section>
 
   <section class="about">
     <div class="wrap">
       <h2>على المحل</h2>
-      <div id="aboutBody"></div>
+      <div id="aboutBody" style="margin-top:16px"></div>
     </div>
   </section>
 
@@ -225,9 +275,10 @@ const SITE = {
     category: "مقهى ومخبزة",
     area: "أنزا · أكادير",
     tagline: "قهوة محمّصة يومياً، فطور مغربي، وحلويات تخرج من الفرن في نفس الصباح.",
-    // الألوان: بدّل غير هاد الجوج
-    accent: "#0F6B4F",
-    accentDark: "#0A4A37"
+    // الألوان: بدّل غير هاد التلاتة
+    accent: "#7C3AED",     // الأساسي (بنفسجي)
+    accent2: "#DB2777",    // الثاني (وردي)
+    accent3: "#F59E0B"     // الثالث (برتقالي/ذهبي)
   },
 
   demo: {
@@ -250,11 +301,11 @@ const SITE = {
     { label: "الأحد",            time: "08:00 – 22:00", days: [0] }
   ],
 
-  highlights: ["تحميص يومي", "فطور حتى 12:00", "توصيل داخل أنزا"],
+  highlights: ["تحميص يومي", "توصيل داخل أنزا"],
 
   about: [
     "محل صغير في قلب أنزا، كنخدمو فيه القهوة والفطور المغربي والحلويات اللي كتخرج من الفرن ديالنا في نفس الصباح.",
-    "الجلسة هادية، الواي فاي مجاني، والخدمة سريعة. وكل شي كيتحضر يوم بيوم، بلا مواد محفوظة."
+    "الجلسة هادية، الواي فاي مجاني، والفطور كيبقى حتى 12:00. وكل شي كيتحضر يوم بيوم، بلا مواد محفوظة."
   ],
 
   menuSub: "الأسعار بالدرهم المغربي، والمنيو كيتبدل مع الموسم.",
@@ -297,9 +348,12 @@ const SITE = {
   const el = (id) => d.getElementById(id);
   const root = d.documentElement.style;
 
-  // الألوان
-  root.setProperty('--accent', SITE.brand.accent);
-  root.setProperty('--accent-dark', SITE.brand.accentDark);
+  // الألوان (نفسها كتنتقل للتدرّجات فالواجهة والأزرار)
+  const c1 = SITE.brand.accent, c2 = SITE.brand.accent2, c3 = SITE.brand.accent3;
+  root.setProperty('--accent', c1);
+  root.setProperty('--accent-2', c2);
+  root.setProperty('--accent-3', c3);
+  root.setProperty('--grad', 'linear-gradient(115deg,' + c1 + ' 0%,' + c2 + ' 52%,' + c3 + ' 100%)');
 
   // روابط
   const waDigits = SITE.contact.whatsapp.replace(/[^\d]/g, '');
