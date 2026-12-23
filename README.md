@@ -18,7 +18,7 @@
 ```js
 const SITE = {
   brand: { name: "مقهى النخيل", category: "مقهى ومخبزة", area: "أنزا · أكادير",
-           tagline: "…", accent: "#0F6B4F", accentDark: "#0A4A37" },
+           tagline: "…", accent: "#7C3AED", accent2: "#DB2777", accent3: "#F59E0B" },
   contact: { phoneDisplay: "06 00 00 00 00", phone: "+212600000000",
              whatsapp: "+212600000000", whatsappText: "…",
              address: "…", mapQuery: "Anza, Agadir, Morocco" },
@@ -29,7 +29,7 @@ const SITE = {
 ```
 
 - **الاسم والوصف**: `brand`
-- **الألوان**: `brand.accent` (اللون الأساسي) و `brand.accentDark` (الغامق عند الضغط)
+- **الألوان**: `brand.accent` و `brand.accent2` و `brand.accent3` — التلاتة كيدخلو فالتدرّج ديال الواجهة والأزرار والشريط العلوي. بدّلهم وكولشي كيتبع.
 - **الهاتف وواتساب**: `contact` — رقم واتساب بلا `+` وبلا صفر فالبداية، مثال: `212612345678`
 - **التوقيت**: `hours` — `days` هي أرقام الأيام (0 = الأحد … 6 = السبت) باش يتعلّم اليوم الحالي
 - **المنيو / الخدمات**: `menu` — زيد ولا حيد مجموعات وأثمنة براحتك
