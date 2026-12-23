@@ -1,4 +1,4 @@
-undefined<!doctype html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
@@ -34,6 +34,117 @@ undefined<!doctype html>
 
 <!-- ============ الواجهة: شاشة وحدة بلا سكرول ============ -->
 <main class="hero" id="top">
+  <div class="sky" aria-hidden="true">
+    <div class="stars" id="stars"></div>
+    <div class="arch-shape"></div>
+  </div>
+
+  <div class="hero-content">
+    <p class="eyebrow"><span class="eyebrow-dot"></span><span id="eyebrow">أنزا · أكادير</span></p>
+
+    <h1 class="title">
+      <span class="script" id="heroScript">ليلة رأس السنة</span>
+      <span class="big" id="bigTitle">أزور</span>
+    </h1>
+
+    <p class="subtitle" id="tagline">مشاوي على الفحم، سمك طازج من ميناء أكادير، وأطباق مغربية بحال الدار.</p>
+
+    <div class="timer" id="timer" role="timer" aria-label="الوقت الباقي على رأس السنة">
+      <div class="unit"><span id="d">00</span><small>أيام</small></div>
+      <div class="unit"><span id="h">00</span><small>سوايع</small></div>
+      <div class="unit"><span id="m">00</span><small>دقايق</small></div>
+      <div class="unit"><span id="s">00</span><small>ثواني</small></div>
+    </div>
+
+    <div class="cta">
+      <a class="btn btn-primary" id="heroWa" href="#offers"><span class="btn-shine"></span>احجز طاولة</a>
+      <a class="btn btn-ghost" href="#offers">شوف العروض</a>
+    </div>
+  </div>
+
+  <div class="festoon" id="festoon" aria-hidden="true"></div>
+
+  <div class="dunes" aria-hidden="true">
+    <i class="dune d1"></i><i class="dune d2"></i><i class="dune d3"></i>
+  </div>
+
+  <p class="footnote" aria-hidden="true">✦ Bonne Année ✦</p>
+</main>
+
+<!-- ============ عروض رأس السنة ============ -->
+<section class="offers" id="offers">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="badge" id="offerBadge">31 دجنبر</span>
+      <h2 class="sec-title" id="offerTitle">عروض رأس السنة</h2>
+      <p class="sec-sub" id="offerSub">ثلاث صيغ للعيد، والحجز كيتأكد فواتساب.</p>
+    </div>
+    <div class="string-line" id="offerString" aria-hidden="true"></div>
+    <div class="offer-grid" id="offerGrid"></div>
+    <p class="note" id="offerNote">الحجز قبل 28 دجنبر · العدد محدود</p>
+  </div>
+</section>
+
+<!-- ============ الخدمات ============ -->
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="sec-title">كيفاش تاخد من عندنا</h2>
+      <p class="sec-sub">أربع طرق، وكلها كتخدم بنفس العناية.</p>
+    </div>
+    <div class="string-line" id="serviceString" aria-hidden="true"></div>
+    <div class="service-grid" id="serviceGrid"></div>
+  </div>
+</section>
+
+<!-- ============ المنيو ============ -->
+<section class="menu" id="menu">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="sec-title">المنيو والأسعار</h2>
+      <p class="sec-sub" id="menuSub">الأسعار بالدرهم المغربي، والمنيو كيتبدل مع الموسم.</p>
+    </div>
+    <div class="string-line" id="menuString" aria-hidden="true"></div>
+    <div class="menu-body" id="menuBody"></div>
+  </div>
+</section>
+
+<!-- ============ الأوقات والاتصال ============ -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="sec-title">فين كاين وكيفاش تحجز</h2>
+      <p class="sec-sub">أنزا، أكادير · الحجز على واتساب ولا بالتليفون.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="card hours-card">
+        <h3 class="card-title">أوقات العمل</h3>
+        <div id="hoursList"></div>
+      </div>
+      <div class="card contact-card">
+        <h3 class="card-title">العنوان والاتصال</h3>
+        <p class="addr" id="addrLine">شارع محمد الخامس، حي الداخلة، أكادير</p>
+        <div class="contact-actions">
+          <a class="btn btn-primary" id="waBig" href="#"><span class="btn-shine"></span>واتساب</a>
+          <a class="btn btn-ghost" id="telLink" href="#">تليفون</a>
+          <a class="btn btn-ghost" id="mapLink" href="#" target="_blank" rel="noopener">الخريطة</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <p class="foot-name" id="footName">مطعم أزور</p>
+  <p class="foot-line" id="footLine"></p>
+  <p class="foot-demo" id="footDemo">نموذج تجريبي — الاسم والأسعار والعروض والأرقام وهمية.</p>
+</footer>
+
+<noscript><p style="padding:16px;text-align:center;color:#fff">هاد الصفحة كتحتاج JavaScript باش تخدم. للتجربة، حلّها بمتصفح عادي.</p></noscript>
+
+<script src="script.js"></script>
+</body>
+</html>
   <div class="sky" aria-hidden="true">
     <div class="stars" id="stars"></div>
     <div class="arch-shape"></div>
